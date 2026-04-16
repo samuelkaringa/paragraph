@@ -1,0 +1,9 @@
+
+
+.list{
+    list-style-type: square;
+}
+
+#user{
+    list-style-type: circle;
+}
